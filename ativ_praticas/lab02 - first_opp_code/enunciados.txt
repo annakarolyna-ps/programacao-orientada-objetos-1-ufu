@@ -5,12 +5,10 @@ Crie uma classe Candidato, que conterá todas as informações dos candidatos.
 
 Em uma outra classe (outro código Java), instancie 3 objetos, com informações dos candidatos do município¹ de código que contenha os três últimos dígitos do seu número de matrícula² . Faça atribuição de valores no próprio código e mostre as informações na tela.
 
-¹
-https://divulgacandcontas.tse.jus.br/divulga/#/home
+¹https://divulgacandcontas.tse.jus.br/divulga/#/home
 
 
-²
-https://www.ibge.gov.br/explica/codigos-dos-municipios.php
+²https://www.ibge.gov.br/explica/codigos-dos-municipios.php
 
 Exemplo: Matrícula 1123BSI987
 Código: 987
@@ -22,12 +20,11 @@ Crie um novo projeto, semelhante ao exercício anterior. Torne todas os atributo
 
 # Ex03
 Crie no programa principal um vetor de candidatos e instancie os candidatos. Mostre as informações de todos os candidatos. Utilize laços para manipulação do vetor.
-> Verifique também como utilizar o enhanced-for em Java
+--> Verifique também como utilizar o enhanced-for em Java
 
 # Ex04
 <<<<<<< HEAD
-Crie uma nova classe chamada Eleição (Eleicao - evitar acentuação e cedilha), que é composta pelo nome do município, o número de votantes, os candidatos, e outras informações que julgar pertinente. Instancie duas Eleições (busque por outro município).
-c
+Crie uma nova classe chamada Eleição (Eleicao - evitar acentuação e cedilha), que é composta pelo nome do município, o número de votantes, os candidatos, e outras informações que julgar pertinente. Instancie duas Eleições (busque por outro município).c
 =======
 Refaça o exercício 02 utilizando construtores para inicialização dos atributos dos objetos criados. 
 
@@ -40,5 +37,3 @@ Refaça o código do exercício anterior para que a Eleição em uma determinada
 # Ex07
 Implemente em Java o TADProduto que fizemos em C, utilizando as melhores práticas de encapsulmento.  Crie pelo menos dois construtores (pense quais seriam boas possibilidades). No programa principal instancie vários produtos utilizando vetores para armazenamento. No programa principal crie um método para ordenar o vetor pelo nome do produto (pode utilizar um Insertion/Selection Sort)
 
-
->>>>>>> 429f9aeb0d3fa576d9caaee9a1a43ff4891bd903
