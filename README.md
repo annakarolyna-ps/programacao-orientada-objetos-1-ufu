@@ -31,6 +31,19 @@ Este repositório reúne exercícios, projetos, implementações e atividades de
 
 ---
 
+## 📁 Estrutura do Projeto
+
+```bash
+programacao-orientada-objetos-1-ufu/
+│
+├── ativ_praticas/    # Laboratórios e exercícios práticos
+├── provas/           # Resoluções de provas
+├── trabalho_final/   # Trabalho final da disciplina (TCD Universidade)
+└── README.md
+```
+
+---
+
 ## 🛠️ Tecnologias Utilizadas
 
 - Java
@@ -61,7 +74,7 @@ Graduanda em Ciência da Computação — UFU
 
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Anna%20Santos-8A2BE2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/annakarolynaps)
-[![GitHub](https://img.shields.io/badge/GitHub-annakarolyna--ps-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/annaa-ps)
+[![GitHub](https://img.shields.io/badge/GitHub-annakarolyna--ps-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/annakarolyna-ps)
 
 ---
 
